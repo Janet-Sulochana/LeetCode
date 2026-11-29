@@ -42,6 +42,7 @@ Just to Code!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Janet-Sulochana/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
+| [0007-reverse-integer](https://github.com/Janet-Sulochana/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Janet-Sulochana/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0062-unique-paths](https://github.com/Janet-Sulochana/LeetCode/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/Janet-Sulochana/LeetCode/tree/main/0066-plus-one/) | Easy |
