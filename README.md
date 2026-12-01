@@ -1038,6 +1038,7 @@ Just to Code!!
 | [0197-rising-temperature](https://github.com/Janet-Sulochana/LeetCode/tree/main/0197-rising-temperature/) | Easy |
 | [0511-game-play-analysis-i](https://github.com/Janet-Sulochana/LeetCode/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0584-find-customer-referee](https://github.com/Janet-Sulochana/LeetCode/tree/main/0584-find-customer-referee/) | Easy |
+| [0585-investments-in-2016](https://github.com/Janet-Sulochana/LeetCode/tree/main/0585-investments-in-2016/) | Medium |
 | [0595-big-countries](https://github.com/Janet-Sulochana/LeetCode/tree/main/0595-big-countries/) | Easy |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Janet-Sulochana/LeetCode/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/Janet-Sulochana/LeetCode/tree/main/1068-product-sales-analysis-i/) | Easy |
