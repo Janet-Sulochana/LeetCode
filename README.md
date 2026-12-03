@@ -1062,6 +1062,7 @@ Just to Code!!
 | [1757-recyclable-and-low-fat-products](https://github.com/Janet-Sulochana/LeetCode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [1795-rearrange-products-table](https://github.com/Janet-Sulochana/LeetCode/tree/main/1795-rearrange-products-table/) | Easy |
 | [1873-calculate-special-bonus](https://github.com/Janet-Sulochana/LeetCode/tree/main/1873-calculate-special-bonus/) | Easy |
+| [1978-employees-whose-manager-left-the-company](https://github.com/Janet-Sulochana/LeetCode/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Janet-Sulochana/LeetCode/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
 | [3465-find-products-with-valid-serial-numbers](https://github.com/Janet-Sulochana/LeetCode/tree/main/3465-find-products-with-valid-serial-numbers/) | Easy |
 ## Monotonic Stack
