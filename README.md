@@ -64,6 +64,7 @@ Just to Code!!
 | [0976-largest-perimeter-triangle](https://github.com/Janet-Sulochana/LeetCode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1025-divisor-game](https://github.com/Janet-Sulochana/LeetCode/tree/main/1025-divisor-game/) | Easy |
 | [1033-moving-stones-until-consecutive](https://github.com/Janet-Sulochana/LeetCode/tree/main/1033-moving-stones-until-consecutive/) | Medium |
+| [1037-valid-boomerang](https://github.com/Janet-Sulochana/LeetCode/tree/main/1037-valid-boomerang/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Janet-Sulochana/LeetCode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Janet-Sulochana/LeetCode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1154-day-of-the-year](https://github.com/Janet-Sulochana/LeetCode/tree/main/1154-day-of-the-year/) | Easy |
@@ -266,6 +267,7 @@ Just to Code!!
 | [0997-find-the-town-judge](https://github.com/Janet-Sulochana/LeetCode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1002-find-common-characters](https://github.com/Janet-Sulochana/LeetCode/tree/main/1002-find-common-characters/) | Easy |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Janet-Sulochana/LeetCode/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
+| [1037-valid-boomerang](https://github.com/Janet-Sulochana/LeetCode/tree/main/1037-valid-boomerang/) | Easy |
 | [1051-height-checker](https://github.com/Janet-Sulochana/LeetCode/tree/main/1051-height-checker/) | Easy |
 | [1089-duplicate-zeros](https://github.com/Janet-Sulochana/LeetCode/tree/main/1089-duplicate-zeros/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Janet-Sulochana/LeetCode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
@@ -670,6 +672,7 @@ Just to Code!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/Janet-Sulochana/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
+| [1037-valid-boomerang](https://github.com/Janet-Sulochana/LeetCode/tree/main/1037-valid-boomerang/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Janet-Sulochana/LeetCode/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/Janet-Sulochana/LeetCode/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Janet-Sulochana/LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
