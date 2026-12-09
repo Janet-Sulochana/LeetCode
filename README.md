@@ -472,6 +472,7 @@ Just to Code!!
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Janet-Sulochana/LeetCode/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Janet-Sulochana/LeetCode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Janet-Sulochana/LeetCode/tree/main/1403-minimum-subsequence-in-non-increasing-order/) | Easy |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Janet-Sulochana/LeetCode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Janet-Sulochana/LeetCode/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Janet-Sulochana/LeetCode/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
@@ -774,6 +775,7 @@ Just to Code!!
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/Janet-Sulochana/LeetCode/tree/main/1374-generate-a-string-with-characters-that-have-odd-counts/) | Easy |
 | [1408-string-matching-in-an-array](https://github.com/Janet-Sulochana/LeetCode/tree/main/1408-string-matching-in-an-array/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1436-destination-city](https://github.com/Janet-Sulochana/LeetCode/tree/main/1436-destination-city/) | Easy |
 | [1446-consecutive-characters](https://github.com/Janet-Sulochana/LeetCode/tree/main/1446-consecutive-characters/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Janet-Sulochana/LeetCode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
@@ -1008,6 +1010,7 @@ Just to Code!!
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Janet-Sulochana/LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Janet-Sulochana/LeetCode/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Janet-Sulochana/LeetCode/tree/main/1403-minimum-subsequence-in-non-increasing-order/) | Easy |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/Janet-Sulochana/LeetCode/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/Janet-Sulochana/LeetCode/tree/main/1736-latest-time-by-replacing-hidden-digits/) | Easy |
