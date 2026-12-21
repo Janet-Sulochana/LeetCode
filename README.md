@@ -1331,6 +1331,7 @@ Just to Code!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0193-valid-phone-numbers](https://github.com/Janet-Sulochana/LeetCode/tree/main/0193-valid-phone-numbers/) | Easy |
+| [0195-tenth-line](https://github.com/Janet-Sulochana/LeetCode/tree/main/0195-tenth-line/) | Easy |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
