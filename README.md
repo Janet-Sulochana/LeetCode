@@ -330,6 +330,7 @@ Just to Code!!
 | [1710-maximum-units-on-a-truck](https://github.com/Janet-Sulochana/LeetCode/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1720-decode-xored-array](https://github.com/Janet-Sulochana/LeetCode/tree/main/1720-decode-xored-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Janet-Sulochana/LeetCode/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Janet-Sulochana/LeetCode/tree/main/1743-restore-the-array-from-adjacent-pairs/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Janet-Sulochana/LeetCode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Janet-Sulochana/LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/Janet-Sulochana/LeetCode/tree/main/1773-count-items-matching-a-rule/) | Easy |
@@ -656,6 +657,7 @@ Just to Code!!
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1525-number-of-good-ways-to-split-a-string/) | Medium |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/Janet-Sulochana/LeetCode/tree/main/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Janet-Sulochana/LeetCode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Janet-Sulochana/LeetCode/tree/main/1743-restore-the-array-from-adjacent-pairs/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Janet-Sulochana/LeetCode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/Janet-Sulochana/LeetCode/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
@@ -1004,6 +1006,7 @@ Just to Code!!
 | [0733-flood-fill](https://github.com/Janet-Sulochana/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/Janet-Sulochana/LeetCode/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Janet-Sulochana/LeetCode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Janet-Sulochana/LeetCode/tree/main/1743-restore-the-array-from-adjacent-pairs/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Janet-Sulochana/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
