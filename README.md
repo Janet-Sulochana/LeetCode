@@ -177,6 +177,7 @@ Just to Code!!
 | [1227-airplane-seat-assignment-probability](https://github.com/Janet-Sulochana/LeetCode/tree/main/1227-airplane-seat-assignment-probability/) | Medium |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1525-number-of-good-ways-to-split-a-string/) | Medium |
 | [1668-maximum-repeating-substring](https://github.com/Janet-Sulochana/LeetCode/tree/main/1668-maximum-repeating-substring/) | Easy |
+| [2222-number-of-ways-to-select-buildings](https://github.com/Janet-Sulochana/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Janet-Sulochana/LeetCode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -714,6 +715,7 @@ Just to Code!!
 | [1732-find-the-highest-altitude](https://github.com/Janet-Sulochana/LeetCode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1854-maximum-population-year](https://github.com/Janet-Sulochana/LeetCode/tree/main/1854-maximum-population-year/) | Easy |
 | [1915-number-of-wonderful-substrings](https://github.com/Janet-Sulochana/LeetCode/tree/main/1915-number-of-wonderful-substrings/) | Medium |
+| [2222-number-of-ways-to-select-buildings](https://github.com/Janet-Sulochana/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/Janet-Sulochana/LeetCode/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/Janet-Sulochana/LeetCode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Janet-Sulochana/LeetCode/tree/main/3028-ant-on-the-boundary/) | Easy |
@@ -845,6 +847,7 @@ Just to Code!!
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Janet-Sulochana/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2129-capitalize-the-title](https://github.com/Janet-Sulochana/LeetCode/tree/main/2129-capitalize-the-title/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Janet-Sulochana/LeetCode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2222-number-of-ways-to-select-buildings](https://github.com/Janet-Sulochana/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Janet-Sulochana/LeetCode/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
