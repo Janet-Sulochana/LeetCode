@@ -94,6 +94,7 @@ Just to Code!!
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Janet-Sulochana/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [1925-count-square-sum-triples](https://github.com/Janet-Sulochana/LeetCode/tree/main/1925-count-square-sum-triples/) | Easy |
+| [1969-minimum-non-zero-product-of-the-array-elements](https://github.com/Janet-Sulochana/LeetCode/tree/main/1969-minimum-non-zero-product-of-the-array-elements/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Janet-Sulochana/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/Janet-Sulochana/LeetCode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Janet-Sulochana/LeetCode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
@@ -1036,6 +1037,7 @@ Just to Code!!
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/Janet-Sulochana/LeetCode/tree/main/1736-latest-time-by-replacing-hidden-digits/) | Easy |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Janet-Sulochana/LeetCode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [1969-minimum-non-zero-product-of-the-array-elements](https://github.com/Janet-Sulochana/LeetCode/tree/main/1969-minimum-non-zero-product-of-the-array-elements/) | Medium |
 | [2027-minimum-moves-to-convert-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/2027-minimum-moves-to-convert-string/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Janet-Sulochana/LeetCode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Janet-Sulochana/LeetCode/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
@@ -1061,6 +1063,7 @@ Just to Code!!
 | [0044-wildcard-matching](https://github.com/Janet-Sulochana/LeetCode/tree/main/0044-wildcard-matching/) | Hard |
 | [0231-power-of-two](https://github.com/Janet-Sulochana/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0486-predict-the-winner](https://github.com/Janet-Sulochana/LeetCode/tree/main/0486-predict-the-winner/) | Medium |
+| [1969-minimum-non-zero-product-of-the-array-elements](https://github.com/Janet-Sulochana/LeetCode/tree/main/1969-minimum-non-zero-product-of-the-array-elements/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
