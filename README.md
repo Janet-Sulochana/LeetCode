@@ -357,6 +357,7 @@ Just to Code!!
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Janet-Sulochana/LeetCode/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Janet-Sulochana/LeetCode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Janet-Sulochana/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/Janet-Sulochana/LeetCode/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/Janet-Sulochana/LeetCode/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Janet-Sulochana/LeetCode/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Janet-Sulochana/LeetCode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
@@ -531,6 +532,7 @@ Just to Code!!
 | [1539-kth-missing-positive-number](https://github.com/Janet-Sulochana/LeetCode/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Janet-Sulochana/LeetCode/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Janet-Sulochana/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/Janet-Sulochana/LeetCode/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
