@@ -26,13 +26,16 @@ class Solution:
         if k>w:
             return ""
         l=""
-        while sum(h.values())>0:
-            for ch in sorted(h):
+        cha=sorted(h)
+        t=sum(h.values())
+        while t>0:
+            for ch in cha:
                 if h[ch]==0:continue
                 h[ch]-=1
                 w=countw(h)
                 if k<=w:
                     l+=ch
+                    t-=1
                     break
                 else:
                     k-=w
